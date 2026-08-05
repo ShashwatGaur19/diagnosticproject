@@ -1,0 +1,6 @@
+{
+  "name": "ClinicPrecise Diagnostic Center",
+  "description": "Comprehensive healthcare diagnostic services platform featuring appointment booking, patient portal, test result reporting, and interactive health services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
